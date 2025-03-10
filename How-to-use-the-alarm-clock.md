@@ -1,3 +1,6 @@
+# Read the time
+1. There are numbers
+
 # Set the time
 1. Press button
 
