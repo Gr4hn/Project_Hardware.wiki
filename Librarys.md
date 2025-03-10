@@ -8,6 +8,6 @@ _Includes:_
 * Arduino.h
 <br>
 
-* Wire.h
-* Adafruit_GFX.h
+* [Wire.h](https://docs.arduino.cc/language-reference/en/functions/communication/wire/)
+* [Adafruit_GFX.h](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-gfx-graphics-library.pdf)
 * Adafruit_LEDBackpack.h
