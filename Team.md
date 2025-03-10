@@ -1,13 +1,13 @@
 
 
 ## Component owners:
-* Simbachu - Lights
-* [Gr4hn]<https://github.com/Gr4hn> - Klockdisplay
-* Islandskan - Real time clock
-* Eevixie - Ambient light sensor
+* [Simbachu](https://github.com/simbachu) - Lights
+* [Gr4hn](https://github.com/Gr4hn) - Klockdisplay
+* [Islandskan](https://github.com/islandskan) - Real time clock
+* [Eevixie](https://github.com/eevixie) - Ambient light sensor
 
 ## Function owners:
-* Simbachu - Väckningsprogrammet
-* [Gr4hn]<https://github.com/Gr4hn> - Klockdisplay
-* Islandskan - Klocka
-* Eevixie - Larminställning
+* [Simbachu](https://github.com/simbachu) - Väckningsprogrammet
+* [Gr4hn](https://github.com/Gr4hn) - Klockdisplay
+* [Islandskan](https://github.com/islandskan) - Klocka
+* [Eevixie](https://github.com/eevixie) - Larminställning
