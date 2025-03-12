@@ -12,6 +12,9 @@
 
 ***
 
+* [SevSeg.h](https://github.com/DeanIsMe/SevSeg)
+
+***
 
 * [RTClib.h]( https://adafruit.github.io/RTClib/html/functions_func.html)
 
