@@ -1,0 +1,64 @@
+## Brief description
+The DS1307 Real-time clock(RTC) module is used to count seconds, minutes, hours, date of month, month, day of week, and year(including leap-year compensation). The DS1307 module also has the capability to program and emit square wave frequencies.
+
+## Application
+RTCs are used in projects that require timing, time tracking, and task scheduling. Some examples are; data loggers, watches, clocks, servers, GPS, and automation. 
+> Note: The examples are some general uses for RTC chips and/or modules, and not specific to the DS1307 or specific to this project.
+
+## Pin assignment and description
+<!-- add diagram of the pin assignment -->
+
+### Pin description
+|Pin label 	|Description|
+|-----------|-----------------------------------|
+|VCC		|Primary powery supply, 5V|
+|GND		|Ground|
+|X1, X2		|Connection to 32.768 kHz Crystal|
+|VBat		|3V Battery backup input|
+|SDA		|Serial data, data input and output|
+|SCL		|Serial clock, synchronizes data|
+|SQW/OUT	|Square wave/Output driver|
+
+> Note: Depending on the board used, the pin assignment may vary, so always refer to the documentation for that specific board.
+
+## Communication interface
+The RTC module uses I2C communication protocol, using a 2 wire serial bus interface to communicate with the microcontrolller. The I2C communication uses two pins to: Serial Data(SDA) and Serial Clock(SCL). These are connected to the corresponding I2C compatible pins on the board to synchronize, transfer, and receive data on the serial interface.
+
+### Pin Connection
+On the Arduino Uno Rev 4, these pins are wired to the following pins:
+|RTC Pin label	|Arduino Board pin	|
+|---------------|-------------------|
+|SCL			|SCL, A5			|
+|SDA			|SDA, A4			|
+
+## Power supply
+The DS1307 module gets it primary power supply through the VCC and GND pins. VCC is the 5V input, that is provided from the Arduino board.
+The DS1307 is also powered by a 3V battery input. This allows the RTC to keep track of time even if the Arduino loses its power source, needs to be rebooted, or needs to be reprogrammed. It can also provides the RTC with the capability for 56 bytes of nonvolotile RAM data storage. Through a built-in circuit that sense power failures or voltage drops, the RTC can automatically switch to its 500 nA battery backup mode.
+> Note: The DS1307 module needs to have 5 volts applied(within normal limits, so between 3.3V - 5.5V) in order to be accessible to read and write data to/from it. If the battery backup mode is enabled, read and writes are inhibited. 
+
+<!-- ## Module parts -->
+<!-- if it's relevant -->
+
+## Circuit/wire diagram
+<!-- Add diagram -->
+
+## Schematic diagram
+<!-- Add diagram -->
+
+## Software requirements/libraries
+For this project, we'll be using the [RTClib](https://github.com/adafruit/RTClib) library to communicate with the DS1307 module. The library provides handy classes and member functions to initialize, test connection, and set time. 
+
+For a more detailed description of the library's Class structure and class members, refer to the RTClib library documentation listed under [Resources](#resources).
+<!-- other software requirements? -->
+
+## Test code
+<!-- add example/test/init code from documentation -->
+
+## Resources
+[Datasheet](https://cdn.sparkfun.com/assets/5/3/1/1/3/DS1307.pdf)
+
+[Adafruit guide - DS1307 RTC](https://learn.adafruit.com/ds1307-real-time-clock-breakout-board-kit/overview)
+
+[Adafruit RTClib library documentation](https://adafruit.github.io/RTClib/html/index.html)
+
+[Adafruit RTClib library RTC DS 1307 Class reference](https://adafruit.github.io/RTClib/html/class_r_t_c___d_s1307.html)
