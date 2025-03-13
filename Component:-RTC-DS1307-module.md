@@ -5,8 +5,11 @@ The DS1307 Real-time clock(RTC) module is used to count seconds, minutes, hours,
 RTCs are used in projects that require timing, time tracking, and task scheduling. Some examples are; data loggers, watches, clocks, servers, GPS, and automation. 
 > Note: The examples are some general uses for RTC chips and/or modules, and not specific to the DS1307 or specific to this project.
 
-## Pin assignment and description
-<!-- add diagram of the pin assignment -->
+## Pinout and description
+<!-- add diagram of the pinout of the DS1307 chip -->
+<p align="center">
+<img title="DS1307 pinout" alt="the pinout of the DS1307 chip" src="https://www.learningaboutelectronics.com/images/DS1307-real-time-clock-RTC-pinout.png" />
+</p>
 
 ### Pin description
 |Pin label 	|Description|
@@ -32,7 +35,7 @@ On the Arduino Uno Rev 4, these pins are wired to the following pins:
 |SDA			|SDA, A4			|
 
 ## Power supply
-The DS1307 module gets it primary power supply through the VCC and GND pins. VCC is the 5V input, that is provided from the Arduino board.
+The DS1307 module gets it primary power supply through the VCC. VCC is the 5V input, that is provided from the Arduino board.
 The DS1307 is also powered by a 3V battery input. This allows the RTC to keep track of time even if the Arduino loses its power source, needs to be rebooted, or needs to be reprogrammed. It can also provides the RTC with the capability for 56 bytes of nonvolotile RAM data storage. Through a built-in circuit that sense power failures or voltage drops, the RTC can automatically switch to its 500 nA battery backup mode.
 > Note: The DS1307 module needs to have 5 volts applied(within normal limits, so between 3.3V - 5.5V) in order to be accessible to read and write data to/from it. If the battery backup mode is enabled, read and writes are inhibited. 
 
@@ -43,7 +46,9 @@ The DS1307 is also powered by a 3V battery input. This allows the RTC to keep tr
 <!-- Add diagram -->
 
 ## Schematic diagram
-<!-- Add diagram -->
+<p align="center">
+<img title="schematic of DS1307" alt="schematic of DS1307 at adafruit" src="https://components101.com/sites/default/files/inline-images/Application-Circuit.png" />
+</p>
 
 ## Software requirements/libraries
 For this project, we'll be using the [RTClib](https://github.com/adafruit/RTClib) library to communicate with the DS1307 module. The library provides handy classes and member functions to initialize, test connection, and set time. 
