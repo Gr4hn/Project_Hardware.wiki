@@ -1,4 +1,4 @@
-# Library's to use
+# Libraries to use
 
 * [Wire.h](https://docs.arduino.cc/language-reference/en/functions/communication/wire/)
 
