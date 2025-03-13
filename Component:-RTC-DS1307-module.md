@@ -58,6 +58,41 @@ For a more detailed description of the library's Class structure and class membe
 
 ## Test code
 <!-- add example/test/init code from documentation -->
+Test sketch to setup and read time from [RTClib library's example](RTClib).
+
+```
+#include "RTClib.h"
+
+RTC_DS1307 rtc;
+
+void setup() {
+  Serial.begin(57600);
+  if(!rtc.begin()) {
+    Serial.println("Couldn't find RTC");
+    Serial.flush();
+  }
+  if(!rtc.isrunning()) {
+    Serial.println(""RTC is not running, set time");
+    rtc.adjust(DateTime(F(__DATE), F(__TIME__)));
+  }
+}
+
+void loop() {
+  DateTime now = rtc.now();
+  Serial.print(now.year(), DEC);
+  Serial.print('/');
+  Serial.print(now.month(), DEC);
+  Serial.print('/');
+  Serial.print(now.day(), DEC);
+  Serial.print(' ');
+  Serial.print(now.hour(), DEC);
+  Serial.print(':');
+  Serial.print(now.minute(), DEC);
+  Serial.print(':');
+  Serial.print(now.second(), DEC);
+  Serial.println();
+}
+```
 
 ## Resources
 [Datasheet](https://cdn.sparkfun.com/assets/5/3/1/1/3/DS1307.pdf)
