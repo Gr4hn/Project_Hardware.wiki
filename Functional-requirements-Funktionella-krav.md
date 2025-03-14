@@ -62,7 +62,7 @@
 16. Systemet ska visuellt indikera larmets tillstånd(på/av) genom att kolonet mellan timme och minut är statiskt(på) eller tickande(av).
 
 ### Larmfunktioner
-17. När den inställda larmtiden nås, utlöser systemet larmet.
+17. När den inställda larmtiden nås, kommer systemet att utlösa larmet.
 18. När larmet utlöses ska lamporna gradvis öka i ljusstyrka och ljudet ska starta.
 19. Lamporna ska justera ljustemperatur och ljusstyrka beroende på hur ljust det är i rummet.
 20. Larmet ska automatiskt snooza efter 5 mintuer om ingen användarinteraktion sker.
