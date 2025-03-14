@@ -4,34 +4,34 @@
 1. The system shall display the current time in 24-format.
 2. The system shall display the current time in hours and minutes, specifically HH:MM.
 3. The system shall display a colon between the hours and minutes.
-23. The system shall adjust the brightness of the time displayed depending on how bright or dark the room is.
+4. The system shall adjust the brightness of the time displayed depending on how bright or dark the room is.
 
 ### Time setting
-4. The user shall be able to enter _Time setting mode_ by pressing and holding the _Snooze_ button for 2 seconds.
-5. In _Time setting mode_, the sytem shall display the currently set time with blinking digits.
-6. In _Time setting mode_, the user shall be able to increment the hour using the _Hour_ button.
-7. In _Time setting mode_, the user shall be able to increment the minute using the _Minute_ button.
-8. The user shall be able to exit _Time setting mode_ y pressing and holding the _Snooze_ button until the blinking stops.
+5. The user shall be able to enter _Time setting mode_ by pressing and holding the _Snooze_ button for 2 seconds.
+6. In _Time setting mode_, the sytem shall display the currently set time with blinking digits.
+7. In _Time setting mode_, the user shall be able to increment the hour using the _Hour_ button.
+8. In _Time setting mode_, the user shall be able to increment the minute using the _Minute_ button.
+9. The user shall be able to exit _Time setting mode_ y pressing and holding the _Snooze_ button until the blinking stops.
 
 ### Alarm time setting
-9. The user shall be able to enter _Alarm time setting mode_ by pressing and holding the _Alarm on/off_ button for 2 seconds.
-10. In _Alarm time setting mode_, the system shall display the currently set alarm time with blinking digits.
-11. In _Alarm time setting mode_, the user shall be able to increment the alarm hour using the _Hour_ button.
-12. In _Alarm time setting mode_, the user shall able to increment the alarm minute using the _Minute_ button.
-13. The user shall be able to exit the _Alarm time setting mode_ by pressing and holding the _Alarm on/off_button for 2 seconds until the blinking stops, and the current time is displayed.
+10. The user shall be able to enter _Alarm time setting mode_ by pressing and holding the _Alarm on/off_ button for 2 seconds.
+11. In _Alarm time setting mode_, the system shall display the currently set alarm time with blinking digits.
+12. In _Alarm time setting mode_, the user shall be able to increment the alarm hour using the _Hour_ button.
+13. In _Alarm time setting mode_, the user shall able to increment the alarm minute using the _Minute_ button.
+14. The user shall be able to exit the _Alarm time setting mode_ by pressing and holding the _Alarm on/off_button for 2 seconds until the blinking stops, and the current time is displayed.
 
 ## Alarm activation/deactivation
-14. The user shall be able to toogle the alarm state (on/off) by pressing the _Alarm on/off_ once.
-15. The system shall visually indicate the alarm state(on/off) through the static(on) or ticking(off) colon between hours and minutes.
+15. The user shall be able to toogle the alarm state (on/off) by pressing the _Alarm on/off_ once.
+16. The system shall visually indicate the alarm state(on/off) through the static(on) or ticking(off) colon between hours and minutes.
 
 ### Alarm functionalities
-16. When the set alarm time is reached, the system triggers the alarm.
-17. When the alarm is triggered, the lights shall gradually increase in brightness, and the sound shall start.
-18. The lamps shall adjust the light temperature and brightness depending on how bright the room is.
-19. The alarm shall automatically snooze after 5 minutes if  no user interaction occurs.
-20. When the alarm is in snooze mode, the sound shall stop while the lights remain on.
-21. The user shall be able to turn off the alarm until the next day by press the _Alarm on/off_ button during the alarm.
-22. When the alarm is turned off, the lights shall turn off and the sound shall stop.
+17. When the set alarm time is reached, the system triggers the alarm.
+18. When the alarm is triggered, the lights shall gradually increase in brightness, and the sound shall start.
+19. The lamps shall adjust the light temperature and brightness depending on how bright the room is.
+20. The alarm shall automatically snooze after 5 minutes if  no user interaction occurs.
+21. When the alarm is in snooze mode, the sound shall stop while the lights remain on.
+22. The user shall be able to turn off the alarm until the next day by press the _Alarm on/off_ button during the alarm.
+23. When the alarm is turned off, the lights shall turn off and the sound shall stop.
 
 ---
 
