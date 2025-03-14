@@ -1,4 +1,4 @@
-# Gruppinlämning
+# Gruppinlämning - Grupp 6
 
 Varje team lämnar in EN rapport. Börja att skriva på rapporten tidigt och fyll på vartefter projektet löper vidare.
 
