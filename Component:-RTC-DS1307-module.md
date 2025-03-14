@@ -32,8 +32,6 @@ The DS1307 module consists of 5 key components:
 |SCL		|Serial clock, synchronizes data|
 |SQW/OUT	|Square wave/Output driver|
 
-> Note: Depending on the board used, the pin assignment may vary, so always refer to the documentation for that specific board.
-
 ## Communication interface
 The RTC module uses I2C communication protocol, using a 2 wire serial bus interface to communicate with the microcontrolller. The I2C communication uses two pins to: Serial Data(SDA) and Serial Clock(SCL). These are connected to the corresponding I2C compatible pins on the board to synchronize, transfer, and receive data on the serial interface.
 
@@ -43,6 +41,8 @@ On the Arduino Uno Rev 4, these pins are wired to the following pins:
 |---------------|-------------------|
 |SCL			|SCL, A5			|
 |SDA			|SDA, A4			|
+
+> Note: Depending on the board used, the pin assignment may vary, so always refer to the documentation for that specific board.
 
 ## Power supply
 The DS1307 module gets it primary power supply through the VCC. VCC is the 5V input, that is provided from the Arduino board.
