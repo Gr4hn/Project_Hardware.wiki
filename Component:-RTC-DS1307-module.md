@@ -1,15 +1,25 @@
 ## Brief description
-The DS1307 Real-time clock(RTC) module is used to count seconds, minutes, hours, date of month, month, day of week, and year(including leap-year compensation). The DS1307 module also has the capability to program and emit square wave frequencies.
+The DS1307 Real-time clock(RTC) module is a device used to get the time and date. The module provides seconds, minutes, hours, date of month, month, day of week, and year(including leap-year compensation), and can operate in either 12-hour or 24-hour format. The DS1307 module also has the capability to program and emit square wave frequencies. 
 
 ## Application
 RTCs are used in projects that require timing, time tracking, and task scheduling. Some examples are; data loggers, watches, clocks, servers, GPS, and automation. 
 > Note: The examples are some general uses for RTC chips and/or modules, and not specific to the DS1307 or specific to this project.
 
-## Pinout and description
+## Hardware overview
+The DS1307 module consists of 5 key components:
+- __DS1307 RTC chip/IC:__
+- __32.768 kHz Crystal Oscillator:__
+- __24C32N EEPROM chip___
+- __Battery holder, 3V CR2032:__
+
+
+
+## Chip pinout and description
 <!-- add diagram of the pinout of the DS1307 chip -->
 <p align="center">
 <img title="DS1307 pinout" alt="the pinout of the DS1307 chip" src="https://www.learningaboutelectronics.com/images/DS1307-real-time-clock-RTC-pinout.png" />
 </p>
+
 
 ### Pin description
 |Pin label 	|Description|
