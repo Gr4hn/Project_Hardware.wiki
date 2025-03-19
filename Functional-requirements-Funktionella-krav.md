@@ -59,12 +59,12 @@
 10. Användaren ska kunna gå in i **`{Larmtidsinställningsläget}`** genom att trycka och hålla in **`[Larm på/av]`** knappen i 3 sekunder.
 11. I **`{Larmtidsinställningsläget}`** ska systemet visa den aktuella larmtiden med blinkande siffror, där timmar visas först.
 12. I **`{Larmtidsinställningsläget}`** ska användaren kunna justera larmtimmarna medan timsiffrorna blinkar:
-   * Öka timmarna med **`[Tim/+]`** knappen.
-   * Minska timmarna med **`[Minut/-]`** knappen.
+    * Öka timmarna med **`[Tim/+]`** knappen.
+    * Minska timmarna med **`[Minut/-]`** knappen.
 13. I **`{Larmtidsinställningsläget}`** ska användaren kunna bekräfta timinställningen och gå vidare till minutinställningen genom att trycka på **`[Larm på/av]`** knappen.
 14. I **`{Larmtidsinställningsläget}`** ska användaren kunna justera larmminuterna medan minutsiffrorna blinkar:
-   * Öka minuterna med **`[Tim/+]`** knappen.
-   * Minska minuterna med **`[Minut/-]`** knappen.
+    * Öka minuterna med **`[Tim/+]`** knappen.
+    * Minska minuterna med **`[Minut/-]`** knappen.
 15. Användaren ska kunna spara larmtiden och lämna **`{Larmtidsinställningsläget}`** genom att trycka på **`[Larm på/av]`** knappen, varpå siffrorna slutar blinka och den aktuella tiden visas.
 
 ### Larmaktivering/avaktivering
