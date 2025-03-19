@@ -11,10 +11,6 @@ The DS1307 module consists of 5 key components:
 
 ## Chip pinout and description
 <!-- add diagram of the pinout of the DS1307 chip -->
-<p align="center">
-<img title="DS1307 pinout" alt="the pinout of the DS1307 chip" src="https://www.learningaboutelectronics.com/images/DS1307-real-time-clock-RTC-pinout.png" />
-</p>
-
 
 ### Pin description
 |Pin label 	|Description|
@@ -26,6 +22,9 @@ The DS1307 module consists of 5 key components:
 |SDA		|Serial data, data input and output|
 |SCL		|Serial clock, synchronizes data|
 |SQW/OUT	|Square wave/Output driver|
+
+
+<img title="DS1307 pinout" alt="the pinout of the DS1307 chip" src="https://www.learningaboutelectronics.com/images/DS1307-real-time-clock-RTC-pinout.png" />
 
 ## Communication interface
 The RTC module uses I2C communication protocol, using a 2 wire serial bus interface to communicate with the microcontrolller. The I2C communication uses two pins to: Serial Data(SDA) and Serial Clock(SCL). These are connected to the corresponding I2C compatible pins on the board to synchronize, transfer, and receive data on the serial interface.
