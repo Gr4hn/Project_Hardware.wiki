@@ -1,37 +1,42 @@
 ## Functional requirements
 
 ### Time display
-1. The system shall display the current time in 24-format.
+1. The system shall display the current time in 24-hour format.
 2. The system shall display the current time in hours and minutes, specifically HH:MM.
 3. The system shall display a colon between the hours and minutes.
-4. The system shall adjust the brightness of the time displayed depending on how bright or dark the room is.
+4. The system shall adjust the brightness of the displayed time depending on how bright or dark the room is.
 
 ### Time setting
-5. The user shall be able to enter _Time setting mode_ by pressing and holding the _Snooze_ button for 2 seconds.
-6. In _Time setting mode_, the sytem shall display the currently set time with blinking digits.
-7. In _Time setting mode_, the user shall be able to increment the hour using the _Hour_ button.
-8. In _Time setting mode_, the user shall be able to increment the minute using the _Minute_ button.
-9. The user shall be able to exit _Time setting mode_ y pressing and holding the _Snooze_ button until the blinking stops.
+5. The user shall be able to enter **`{Time setting mode}`** by pressing and holding the **`[Snooze]`** button for 2 seconds.
+6. In **`{Time setting mode}`**, the system shall display the set time with blinking digits.
+7. In **`{Time setting mode}`**, the user shall be able to increase the hour using the **`[Hour/+]`** button.
+8. In **`{Time setting mode}`**, the user shall be able to increase the minute using the **`[Minute/-]`** button.
+9. The user shall be able to exit **`{Time setting mode}`** by pressing and holding the **`[Snooze]`** button until the blinking stops.
 
 ### Alarm time setting
-10. The user shall be able to enter _Alarm time setting mode_ by pressing and holding the _Alarm on/off_ button for 2 seconds.
-11. In _Alarm time setting mode_, the system shall display the currently set alarm time with blinking digits.
-12. In _Alarm time setting mode_, the user shall be able to increment the alarm hour using the _Hour_ button.
-13. In _Alarm time setting mode_, the user shall able to increment the alarm minute using the _Minute_ button.
-14. The user shall be able to exit the _Alarm time setting mode_ by pressing and holding the _Alarm on/off_button for 2 seconds until the blinking stops, and the current time is displayed.
+10. The user shall be able to enter **`{Alarm time setting mode}`** by pressing and holding the **`[Alarm on/off]`** button for 3 seconds.
+11. In **`{Alarm time setting mode}`**, the system shall display the current alarm time with blinking digits, starting with the hour.
+12. In **`{Alarm time setting mode}`**, the user shall be able to adjust the alarm hours while the hour digits are blinking:
+    * Increase the hours using the **`[Hour/+]`** button.
+    * Decrease the hours using the **`[Minute/-]`** button.
+13. In **`{Alarm time setting mode}`**, the user shall be able to confirm the hour setting and move to minute setting by pressing the **`[Alarm on/off]`** button.
+14. In **`{Alarm time setting mode}`**, the user shall be able to adjust the alarm minutes while the minute digits are blinking:
+    * Increase the minutes using the **`[Hour/+]`** button.
+    * Decrease the minutes using the **`[Minute/-]`** button.
+15. The user shall be able to save the alarm time and exit **`{Alarm time setting mode}`** by pressing the **`[Alarm on/off]`** button, after which the digits stop blinking and the current time is displayed.
 
-## Alarm activation/deactivation
-15. The user shall be able to toogle the alarm state (on/off) by pressing the _Alarm on/off_ once.
-16. The system shall visually indicate the alarm state(on/off) through the static(on) or ticking(off) colon between hours and minutes.
+### Alarm activation/deactivation
+16. The user shall be able to toggle the alarm state (on/off) by pressing the **`[Alarm on/off]`** button once.
+17. The system shall visually indicate the alarm state (on/off) by displaying a static colon (on) or a blinking colon (off) between the hours and minutes.
 
 ### Alarm functionalities
-17. When the set alarm time is reached, the system triggers the alarm.
-18. When the alarm is triggered, the lights shall gradually increase in brightness, and the sound shall start.
-19. The lamps shall adjust the light temperature and brightness depending on how bright the room is.
-20. The alarm shall automatically snooze after 5 minutes if  no user interaction occurs.
-21. When the alarm is in snooze mode, the sound shall stop while the lights remain on.
-22. The user shall be able to turn off the alarm until the next day by press the _Alarm on/off_ button during the alarm.
-23. When the alarm is turned off, the lights shall turn off and the sound shall stop.
+18. When the set alarm time is reached, the system shall trigger the alarm.
+19. When the alarm is triggered, the lights shall gradually increase in brightness and the sound shall start.
+20. The lights shall adjust the light temperature and brightness depending on how bright the room is.
+21. The alarm shall automatically enter snooze mode after 5 minutes if no user interaction occurs.
+22. When the alarm is in snooze mode, the sound shall stop while the lights remain on.
+23. The user shall be able to turn off the alarm until the next day by pressing the **`[Alarm on/off]`** button while the alarm is active.
+24. When the alarm is turned off, the lights shall turn off and the sound shall stop.
 
 ---
 
@@ -44,11 +49,11 @@
 4. Systemet ska justera ljusstyrkan på den visade tiden beroende på hur ljust eller mörkt rummet är.
 
 ### Tidsinställning
-5. Användaren ska kunna gå in i _Tidsinställningsläget_ genpm att trycka och hålla in _Snooze_-knappen i 2 sekunder.
-6. I _Tidsinställnignsläget_ ska system visa den inställda tiden med blinkande siffror.
-7. I _Tidsinställningsläget_ ska användaren kunna öka timmen med _Tim_-knappen.
-8. I _Tidsinställningsläget_ ska användaren kunna öka minuten med _Minut_-knappen.
-9. Användaren ska kunna gå ur _Tidsinställnignsläget_ genom att trycka och hålla in _Snooze_-knappen tills blinkande slutar.
+5. Användaren ska kunna gå in i **`{Tidsinställnignsläget}`** genpm att trycka och hålla in **`[Snooze]`** knappen i 2 sekunder.
+6. I **`{Tidsinställnignsläget}`** ska system visa den inställda tiden med blinkande siffror.
+7. I **`{Tidsinställnignsläget}`** ska användaren kunna öka timmen med **`[Tim]`** knappen.
+8. I **`{Tidsinställnignsläget}`** ska användaren kunna öka minuten med **`[Minut]`** knappen.
+9. Användaren ska kunna gå ur **`{Tidsinställnignsläget}`** genom att trycka och hålla in **`[Snooze]`** knappen tills blinkande slutar.
 
 ### Larmtidsinställning
 10. Användaren ska kunna gå in i **`{Larmtidsinställningsläget}`** genom att trycka och hålla in **`[Larm på/av]`** knappen i 3 sekunder.
@@ -63,7 +68,7 @@
 15. Användaren ska kunna spara larmtiden och lämna **`{Larmtidsinställningsläget}`** genom att trycka på **`[Larm på/av]`** knappen, varpå siffrorna slutar blinka och den aktuella tiden visas.
 
 ### Larmaktivering/avaktivering
-16. Användaren ska kunna växla larmet tillstånd(på/av) genom att trycka på _Larm på/av_-knappen en gång.
+16. Användaren ska kunna växla larmet tillstånd(på/av) genom att trycka på **`[Larm på/av]`** knappen en gång.
 17. Systemet ska visuellt indikera larmets tillstånd(på/av) genom att kolonet mellan timme och minut är statiskt(på) eller tickande(av).
 
 ### Larmfunktioner
@@ -72,5 +77,5 @@
 20. Lamporna ska justera ljustemperatur och ljusstyrka beroende på hur ljust det är i rummet.
 21. Larmet ska automatiskt snooza efter 5 mintuer om ingen användarinteraktion sker.
 22. När larmet är i snoozeläge ska ljuset sluta medan lamporna förbli tända.
-23. Användaren ska kunna stänga av larmet till nästa dag genom att trycka på _Larm på/av_-knappen när larmet körs.
+23. Användaren ska kunna stänga av larmet till nästa dag genom att trycka på **`[Larm på/av]`** knappen när larmet körs.
 24. När larmet stängs av ska lamporna stängas av och ljudet ska sluta. 
