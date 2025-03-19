@@ -16,9 +16,6 @@ The TM1637 4-digit 7-segment can be used to display different types of values, f
 
 The TM1637 uses 4 pins:
 
-![PinoutTM1637](https://github.com/user-attachments/assets/a165f762-3d8d-4c91-9a7a-47511dff43c1)
-
-
 ### Pin description
 <!-- what pins are on the component, and what do they do -->
 |Pin label 	|Description						|
@@ -28,7 +25,7 @@ The TM1637 uses 4 pins:
 |DIO		|Data Input/Output, for information of current time	|
 |CLK		|Clock input, for displaying current time		|
 
-
+![PinoutTM1637](https://github.com/user-attachments/assets/a165f762-3d8d-4c91-9a7a-47511dff43c1)
 
 ## Communication interface
 <!-- communication protocol/interface the component uses -->
