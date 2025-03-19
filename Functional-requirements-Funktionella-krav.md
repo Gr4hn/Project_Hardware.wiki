@@ -51,21 +51,26 @@
 9. Användaren ska kunna gå ur _Tidsinställnignsläget_ genom att trycka och hålla in _Snooze_-knappen tills blinkande slutar.
 
 ### Larmtidsinställning
-10. Användaren ska kunna gå in i _Larmtidsinställningsläget_ genom att trycka och hålla in _Larm på/av_-knappen i 2 sekunder.
-11. I _Larmtidsinställningsläget_ ska systemet visa den inställda larmtiden med blinkande siffror.
-12. I _Larmtidsinställningsläget_ ska användaren kunna öka larmtimmen med _Tim_-knappen.
-13. I _larmtidsinställningsläget_ ska användaren kunna öka larmminuten med _Minut_-knappen.
-14. Användaren ska kunna gå ur _larmtidsinställningsläget_ genom att trycka och hålla in _Larm på/av_-knappen i 2 sekunder tills blinkandet slutar och aktuella tid visas.
+10. Användaren ska kunna gå in i **`{Larmtidsinställningsläget}`** genom att trycka och hålla in **`[Larm på/av]`** knappen i 3 sekunder.
+11. I **`{Larmtidsinställningsläget}`** ska systemet visa den aktuella larmtiden med blinkande siffror, där timmar visas först.
+12. I **`{Larmtidsinställningsläget}`** ska användaren kunna justera larmtimmarna medan timsiffrorna blinkar:
+   * Öka timmarna med **`[Tim/+]`** knappen.
+   * Minska timmarna med **`[Minut/-]`** knappen.
+13. I **`{Larmtidsinställningsläget}`** ska användaren kunna bekräfta timinställningen och gå vidare till minutinställningen genom att trycka på **`[Larm på/av]`** knappen.
+14. I **`{Larmtidsinställningsläget}`** ska användaren kunna justera larmminuterna medan minutsiffrorna blinkar:
+   * Öka minuterna med **`[Tim/+]`** knappen.
+   * Minska minuterna med **`[Minut/-]`** knappen.
+15. Användaren ska kunna spara larmtiden och lämna **`{Larmtidsinställningsläget}`** genom att trycka på **`[Larm på/av]`** knappen, varpå siffrorna slutar blinka och den aktuella tiden visas.
 
 ### Larmaktivering/avaktivering
-15. Användaren ska kunna växla larmet tillstånd(på/av) genom att trycka på _Larm på/av_-knappen en gång.
-16. Systemet ska visuellt indikera larmets tillstånd(på/av) genom att kolonet mellan timme och minut är statiskt(på) eller tickande(av).
+16. Användaren ska kunna växla larmet tillstånd(på/av) genom att trycka på _Larm på/av_-knappen en gång.
+17. Systemet ska visuellt indikera larmets tillstånd(på/av) genom att kolonet mellan timme och minut är statiskt(på) eller tickande(av).
 
 ### Larmfunktioner
-17. När den inställda larmtiden nås, kommer systemet att utlösa larmet.
-18. När larmet utlöses ska lamporna gradvis öka i ljusstyrka och ljudet ska starta.
-19. Lamporna ska justera ljustemperatur och ljusstyrka beroende på hur ljust det är i rummet.
-20. Larmet ska automatiskt snooza efter 5 mintuer om ingen användarinteraktion sker.
-21. När larmet är i snoozeläge ska ljuset sluta medan lamporna förbli tända.
-22. Användaren ska kunna stänga av larmet till nästa dag genom att trycka på _Larm på/av_-knappen när larmet körs.
-23. När larmet stängs av ska lamporna stängas av och ljudet ska sluta. 
+18. När den inställda larmtiden nås, kommer systemet att utlösa larmet.
+19. När larmet utlöses ska lamporna gradvis öka i ljusstyrka och ljudet ska starta.
+20. Lamporna ska justera ljustemperatur och ljusstyrka beroende på hur ljust det är i rummet.
+21. Larmet ska automatiskt snooza efter 5 mintuer om ingen användarinteraktion sker.
+22. När larmet är i snoozeläge ska ljuset sluta medan lamporna förbli tända.
+23. Användaren ska kunna stänga av larmet till nästa dag genom att trycka på _Larm på/av_-knappen när larmet körs.
+24. När larmet stängs av ska lamporna stängas av och ljudet ska sluta. 
