@@ -28,6 +28,19 @@
 2. When blinking and showing current set alarm: Press the _Hour_ button to change current hour, press the _Minute_ button to change current minute
 3. Hold down the _Alarm on/off_-button again for 2 seconds until the blinking stops and the alarm is displaying current time again
 
+***
+
+1. Press and hold the **`[Alarm on/off]`** button for 3 seconds.
+2. The display will start flashing the current alarm time, starting with the hour.
+   * Press **`[Hour/+]`** to increase the hour.
+   * Press **`[Minute/-]`** to decrease the hour.
+3. Press **`[Alarm on/off]`** again to confirm the hour and move to the minutes.
+   * Press **`[Hour/+]`** to increase the minutes.
+   * Press **`[Minute/-]`** to decrease the minutes.
+4. Press **`[Alarm on/off]`** one more time to save the alarm time. The display will stop flashing, and your alarm is set!
+
+***
+
 #### **Won't work if we use a slideswitch**
 
 ## When the alarm goes off, choose one of below choices
