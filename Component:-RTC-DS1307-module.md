@@ -1,17 +1,12 @@
 ## Brief description
 The DS1307 Real-time clock(RTC) module is a device used to get the time and date. The module provides seconds, minutes, hours, date of month, month, day of week, and year(including leap-year compensation), and can operate in either 12-hour or 24-hour format. The DS1307 module also has the capability to program and emit square wave frequencies. 
 
-## Application
-RTCs are used in projects that require timing, time tracking, and task scheduling. Some examples are; data loggers, watches, clocks, servers, GPS, and automation. 
-> Note: The examples are some general uses for RTC chips and/or modules, and not specific to the DS1307 or specific to this project.
-
 ## Hardware overview
 The DS1307 module consists of 5 key components:
-- __DS1307 RTC chip/IC:__
-- __32.768 kHz Crystal Oscillator:__
-- __24C32N EEPROM chip___
-- __Battery holder, 3V CR2032:__
-
+- DS1307 RTC chip/IC
+- 32.768 kHz Crystal Oscillator
+- 24C32N EEPROM chip
+- Battery holder, 3V CR2032
 
 
 ## Chip pinout and description
@@ -48,9 +43,6 @@ On the Arduino Uno Rev 4, these pins are wired to the following pins:
 The DS1307 module gets it primary power supply through the VCC. VCC is the 5V input, that is provided from the Arduino board.
 The DS1307 is also powered by a 3V battery input. This allows the RTC to keep track of time even if the Arduino loses its power source, needs to be rebooted, or needs to be reprogrammed. It can also provides the RTC with the capability for 56 bytes of nonvolotile RAM data storage. Through a built-in circuit that sense power failures or voltage drops, the RTC can automatically switch to its 500 nA battery backup mode.
 > Note: The DS1307 module needs to have 5 volts applied(within normal limits, so between 3.3V - 5.5V) in order to be accessible to read and write data to/from it. If the battery backup mode is enabled, read and writes are inhibited. 
-
-<!-- ## Module parts -->
-<!-- if it's relevant -->
 
 ## Circuit/wire diagram
 <!-- Add diagram -->
