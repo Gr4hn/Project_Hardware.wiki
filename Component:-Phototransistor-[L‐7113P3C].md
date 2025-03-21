@@ -8,8 +8,6 @@ The Kingbright L-7113P3C is a high-sensitivity NPN silicon phototransistor house
 ![image](https://github.com/user-attachments/assets/c8954528-cb32-40e7-b29b-c28a898d114c)
 Source: [kjell.com](https://www.kjell.com/globalassets/mediaassets/272927_90042.pdf)
 
-
-
 ## Example Applications: 
 * Automatic brightness control for displays or lighting systems.
 * Light-sensitive alarms and wake-up lights.
@@ -18,6 +16,25 @@ Source: [kjell.com](https://www.kjell.com/globalassets/mediaassets/272927_90042.
 * Mechanically and spectrally matched to the infrared emitting LED lamp.
 * RoHS compliant.
 * Easy interfacing with Arduino and other microcontrollers.
+
+## Pin Layout:
+The component has 2 pins
+* Collector (C)
+    * This is where current flows into the phototransistor when it’s exposed to light.
+    * It typically connects to the positive voltage (via a resistor) or directly to the analog input pin on your microcontroller.
+* Emitter (E)
+    * This is where current flows out of the phototransistor to ground (GND).
+    * The emitter acts as the return path in the circuit.
+
+| Pin Name      | Function                     | Typical Connection        |
+|---------------|------------------------------|---------------------------|
+| Collector (C) | Light-controlled current input | Analog input (A0) and/or resistor to 5V |
+| Emitter (E)   | Current output to ground      | GND                      |
+
+## Relative Spectral Sensitivity (how sensitive a light-sensing component is to different wavelengths of light)
+
+![image](https://github.com/user-attachments/assets/11a2ad33-8fcd-40ae-b467-40d1233a7bd1)
+Source: [kjell.com](https://www.kjell.com/globalassets/mediaassets/272927_90042.pdf)
 
 ## Resources:
 Datasheet: [kjell.com](https://www.kjell.com/globalassets/mediaassets/272927_90042.pdf)
