@@ -71,3 +71,10 @@ Framöver kommer vi behöva försöka sammanfoga det arbete som har skett på eg
 * Fullständigt kod-repo
 * Erfarenheter
 
+### 21/3
+
+Vi har gjort en presentation inför redovisningen där vi kommer visa komponenter som vi har använt, vårt diagram samt en demo av produkten. Vi har haft problem med vår RTC DS1307 som kopplade ifrån sig från I2C-bussen, därav har vi valt att använda oss av en RTC DS1302:a istället - Vilket ledde till förbättrad stabilitet kring visning av tid samt hantering av knappar. 
+Vi har även tagit fram en soluppväcknings-kod som ska sammanfogas med resterande kod för att få en MVP.
+Under tiden har vi tillfört ny dokumentation kring våra komponenter samt även uppdaterat nuvarande dokumentation efter ändrade omständigheter.
+
+
