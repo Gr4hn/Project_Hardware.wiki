@@ -6,6 +6,7 @@
 The Kingbright L-7113P3C is a high-sensitivity NPN silicon phototransistor housed in a 5mm (T-1 3/4) clear lens package. It detects visible and infrared light, producing a current proportional to the light intensity. Which makes it ideal for sensing ambient light levels or detecting light sources in various applications.
 
 ![image](https://github.com/user-attachments/assets/c8954528-cb32-40e7-b29b-c28a898d114c)
+
 Source: [kjell.com](https://www.kjell.com/globalassets/mediaassets/272927_90042.pdf)
 
 ## Example Applications: 
@@ -34,6 +35,7 @@ The component has 2 pins
 ## Relative Spectral Sensitivity (how sensitive a light-sensing component is to different wavelengths of light)
 
 ![image](https://github.com/user-attachments/assets/11a2ad33-8fcd-40ae-b467-40d1233a7bd1)
+
 Source: [kjell.com](https://www.kjell.com/globalassets/mediaassets/272927_90042.pdf)
 
 ## Resources:
