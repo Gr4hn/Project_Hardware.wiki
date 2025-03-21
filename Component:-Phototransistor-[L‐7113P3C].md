@@ -32,7 +32,8 @@ The component has 2 pins
 | Collector (C) | Light-controlled current input | Analog input (A0) and/or resistor to 5V |
 | Emitter (E)   | Current output to ground      | GND                      |
 
-## Relative Spectral Sensitivity (how sensitive a light-sensing component is to different wavelengths of light)
+## Relative Spectral Sensitivity:
+(how sensitive a light-sensing component is to different wavelengths of light)
 
 ![image](https://github.com/user-attachments/assets/11a2ad33-8fcd-40ae-b467-40d1233a7bd1)
 
