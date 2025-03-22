@@ -8,6 +8,7 @@
 
 _Includes:_
 * [Arduino.h](https://docs.arduino.cc/language-reference/#functions)
+* [Wire.h](https://docs.arduino.cc/language-reference/#functions)
 
 ***
 
