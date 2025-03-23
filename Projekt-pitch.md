@@ -10,10 +10,9 @@ Projektet genomförs i 8 team med 4 - 5 personer i varje.
 		- [Varmvit LED](https://www.electrokit.com/led-10mm-varmvit-klar-12000mcd)
 
 
-- Dokumenterar projektet
+- Vi kommer dokumenterae projektet med komponenter som kommer användas och hur det har gått för oss och hur vi sammarbetat. 
 - Vi skapar en ReadMe-fil i vårt Github repo där dokumentation kommer finnas bl.a användarmanual, good to know-information, 
-- SRS
-- Under de 3 första arbetsdagarna
+- Under de 3 första arbetsdagarna ska vi skapa ett repo med delar som kommer behöva såsom Github Projects samt en Wiki sida. Vi går därefter vidare till vad som behöver införskaffas för att slutföra vår idé.
 - Genomför projektet med hjälp av ett agilt arbetssätt
 	- Vi tänkte använda [Github projects](https://github.com/users/Gr4hn/projects/4) där vi kommer ha dagliga stand ups.
 	- Vi kommer använda [Github](https://github.com/Gr4hn/Hardware-Project) som repo.
