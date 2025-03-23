@@ -1,5 +1,6 @@
 ## Introduction
-Welcome to the Wiki! This space serves as a central hub for documentation, providing all the essential information you need to understand the project.
+
+Welcome to the Hardware project Wiki page! This space serves as a central hub for documentation, providing all the essential information you need to understand the project.
 
 What is the Hardware project?
 The project is an Arduino-based alarm clock with time-based, simulated daylight to wake you up in the morning. 
