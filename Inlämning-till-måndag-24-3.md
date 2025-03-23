@@ -47,7 +47,7 @@ Inlämning till måndag 24/3
 * Use the remote to control your device
 * Use the numpad to control your device
 
-### Kretsschema
+
 ## Rapport:
 ### Genomförande & process
 
