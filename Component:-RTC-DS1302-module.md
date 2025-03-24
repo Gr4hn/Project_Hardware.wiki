@@ -38,6 +38,15 @@ The DS1302 uses a synchronous serial interface to communicate with a microproces
 The three wires all have an internal 40kΩ pulldown resistor to ground.
 The communication protocol involves sending a command byte, then followed by either reading or writing a data byte over the interface. Data can be sent or received 1 individual byte at a time, or in a burst up to 31 bytes.
 
+> Serial communication interface vs. I2C
+
+Serial:
+
+- Simpler hardware och software implementation than I2C
+- One-to-one communication(more straight forward than I2C)
+- Sends data bit-by-bit over a single wire
+- 2 to 3 wires(more wires than I2C)
+
 ### Pin Connection
 
 The three wires of the DS1302 can be wired to any of the Arduino's digital pins. 
