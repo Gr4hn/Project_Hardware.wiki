@@ -38,9 +38,7 @@ The DS1302 uses a synchronous serial interface to communicate with a microproces
 The three wires all have an internal 40kΩ pulldown resistor to ground.
 The communication protocol involves sending a command byte, then followed by either reading or writing a data byte over the interface. Data can be sent or received 1 individual byte at a time, or in a burst up to 31 bytes.
 
-> Serial communication interface vs. I2C
-
-Serial:
+### Serial communication interface vs. I2C
 
 - Simpler hardware och software implementation than I2C
 - One-to-one communication(more straight forward than I2C)
